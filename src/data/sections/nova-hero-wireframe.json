@@ -1,0 +1,18 @@
+{
+  "eyebrow": "JAVA FULL STACK / CLOUD & CI/CD / GENERATIVE AI",
+  "heading": "Projektowanie nowoczesnego oprogramowania i",
+  "headingAccent": "rozwiązań chmurowych",
+  "description": "Cześć, jestem Pushpa. Programistka Java Full Stack eksplorująca Generative AI, absolwentka B.Tech Computer Science and Engineering na MITS. Posiadam certyfikat AWS Cloud Practitioner oraz certyfikaty Cisco.",
+  "primaryCTA": { "label": "Zobacz projekty", "href": "#realizacje" },
+  "secondaryCTA": { "label": "O mnie", "href": "#zespol" },
+  "trustedBy": "Technologie",
+  "trustItems": ["JAVA", "REACT", "JENKINS", "AWS", "MYSQL"],
+  "image": "/assets/images/t001-nova/t001-nova-hero.webp",
+  "imageAlt": "Pushpa — Java Full Stack Developer",
+  "stats": [
+    { "value": "798", "label": "Wynik certyfikacji AWS" },
+    { "value": "2+", "label": "Główne zrealizowane projekty" },
+    { "value": "15+", "label": "Narzędzia i technologie" },
+    { "value": "B.Tech", "label": "Informatyka (CSE) MITS" }
+  ]
+}

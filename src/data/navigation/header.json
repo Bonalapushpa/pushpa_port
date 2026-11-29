@@ -1,0 +1,21 @@
+{
+  "menu": [
+    { "label": "O mnie", "href": "#zespol" },
+    { "label": "Umiejętności", "href": "#uslugi" },
+    { "label": "Projekty", "href": "#realizacje" },
+    { "label": "Rekomendacje", "href": "#opinie" }
+  ],
+  "cta": {
+    "label": "Kontakt",
+    "href": "#kontakt",
+    "prefix": "",
+    "hoverLabel": "Napisz do mnie"
+  },
+  "aria": {
+    "menuOpen": "Menu nawigacji",
+    "menuClose": "Zamknij menu",
+    "menuExpand": "Rozwiń podmenu",
+    "navMain": "Nawigacja główna",
+    "drawer": "Menu nawigacji"
+  }
+}

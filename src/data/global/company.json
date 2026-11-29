@@ -1,0 +1,36 @@
+{
+  "fullName": "Pushpa | Java Full Stack Developer & Generative AI",
+  "name": "Pushpa",
+  "branding": {
+    "icon": "ph-code",
+    "font": "Satoshi",
+    "tagline": "Java Full Stack Developer | Generative AI",
+    "logoImage": "",
+    "favicon": "/favicon.svg",
+    "logoSuffix": "Portfolio"
+  },
+  "address": "Madanapalle, Andhra Pradesh",
+  "zipCode": "517325",
+  "city": "Madanapalle",
+  "phone": "+91 90000 00000",
+  "email": "pushpa@portfolio.dev",
+  "hours": "Mon-Fri: 9:00 AM - 6:00 PM",
+  "nip": "",
+  "krs": "",
+  "regon": "",
+  "siteUrl": "https://pushpa.dev",
+  "smtp": {
+    "smtpHost": "smtp.portfolio.dev",
+    "smtpPort": 587,
+    "smtpUser": "pushpa@portfolio.dev",
+    "smtpPass": ""
+  },
+  "socials": {
+    "facebook": "",
+    "instagram": "",
+    "youtube": "",
+    "twitter": "",
+    "github": "https://github.com",
+    "linkedin": "https://linkedin.com"
+  }
+}

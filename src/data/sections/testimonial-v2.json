@@ -1,0 +1,29 @@
+{
+  "title": "Rekomendacje i opinie",
+  "description": "Opinie dotyczące realizacji technicznej, pipeline'ów automatyzacji oraz współpracy inżynierskiej.",
+  "tagline": "Rekomendacje",
+  "avatarAltPrefix": "Zdjęcie",
+  "items": [
+    {
+      "quote": "Pushpa wykazała się dużą dyscypliną inżynierską i precyzją przy wdrażaniu zautomatyzowanego pipeline'u CI/CD w Jenkinsie na AWS EC2 w projekcie Hotstar Clone.",
+      "author": "Mentor DevOps",
+      "initials": "MD",
+      "role": "Opiekun projektu Cloud & CI/CD",
+      "avatar": "https://i.pravatar.cc/150?u=mentor-devops"
+    },
+    {
+      "quote": "Świetne zrozumienie protokołów routingu i topologii bezpieczeństwa sieciowego podczas symulacji Cisco SmartBranch 360.",
+      "author": "Promotor akademicki",
+      "initials": "PA",
+      "role": "Wydział CSE, MITS",
+      "avatar": "https://i.pravatar.cc/150?u=faculty-mits"
+    },
+    {
+      "quote": "Niezawodna i skoncentrowana programistka z solidnymi podstawami w Java, relacyjnych bazach danych, React oraz nowoczesnych narzędziach AI.",
+      "author": "Współpracownik projektu",
+      "initials": "WP",
+      "role": "Full Stack Collaborator",
+      "avatar": "https://i.pravatar.cc/150?u=peer-collaborator"
+    }
+  ]
+}

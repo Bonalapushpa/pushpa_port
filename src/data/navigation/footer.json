@@ -1,0 +1,37 @@
+{
+  "about": "Pushpa — Java Full Stack Developer & Generative AI enthusiast. B.Tech Computer Science and Engineering, MITS.",
+  "contactTitle": "Kontakt",
+  "copyrightText": "Wszelkie prawa zastrzeżone.",
+  "attribution": {
+    "label": "Zbudowano na Nova",
+    "href": "https://github.com/themewagon/nova-astro",
+    "prefix": "Szablon:",
+    "linkLabel": "Nova"
+  },
+  "aria": {
+    "quickNav": "Szybkie linki",
+    "legalDocs": "Dokumenty prawne"
+  },
+  "columns": [
+    {
+      "title": "Nawigacja",
+      "links": [
+        { "label": "O mnie", "href": "#zespol" },
+        { "label": "Umiejętności", "href": "#uslugi" },
+        { "label": "Projekty", "href": "#realizacje" },
+        { "label": "Rekomendacje", "href": "#opinie" }
+      ]
+    },
+    {
+      "title": "Dokumenty",
+      "links": [
+        { "label": "Polityka prywatności", "href": "/polityka-prywatnosci/" },
+        { "label": "Cookies", "href": "/cookies/" }
+      ]
+    }
+  ],
+  "legal": [
+    { "label": "Polityka prywatności", "href": "/polityka-prywatnosci/" },
+    { "label": "Cookies", "href": "/cookies/" }
+  ]
+}

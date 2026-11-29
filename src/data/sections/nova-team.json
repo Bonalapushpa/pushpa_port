@@ -1,0 +1,21 @@
+{
+  "title": "Edukacja i Certyfikaty",
+  "description": "Zmotywowana inżynier oprogramowania z solidnymi podstawami informatyki z MITS, certyfikowana w chmurze AWS oraz sieciach Cisco.",
+  "image": "/assets/images/t001-nova/t001-nova-about-team.webp",
+  "imageAlt": "Środowisko pracy programistycznej Pushpy",
+  "checks": [
+    "B.Tech w Computer Science and Engineering, MITS",
+    "AWS Certified Cloud Practitioner – 798/1000",
+    "Certyfikaty Cisco Networking Academy"
+  ],
+  "teamCount": "MITS",
+  "teamLabel": "B.Tech Computer Science & Engineering",
+  "teamAriaLabel": "Kwalifikacje inżynierskie",
+  "teamAvatars": [
+    { "src": "/assets/images/t001-nova/t001-nova-avatar-01@220.webp", "alt": "Programistka Java Full Stack" },
+    { "src": "/assets/images/t001-nova/t001-nova-avatar-02@220.webp", "alt": "Inżynier DevOps i Chmury" },
+    { "src": "/assets/images/t001-nova/t001-nova-avatar-03@220.webp", "alt": "Entuzjastka Generative AI" }
+  ],
+  "buttonLabel": "Skontaktuj się",
+  "buttonHref": "#kontakt"
+}

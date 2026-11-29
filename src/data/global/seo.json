@@ -1,0 +1,13 @@
+{
+  "defaultTitle": "Pushpa | Java Full Stack Developer & Generative AI",
+  "defaultDescription": "Personal portfolio of Pushpa, Java Full Stack Developer and Generative AI enthusiast. B.Tech in CSE from MITS, AWS Certified Cloud Practitioner.",
+  "defaultOgImage": "/og-image.png",
+  "index": false,
+  "follow": true,
+  "analytics": {
+    "googleAnalyticsId": "",
+    "googleTagManagerId": "",
+    "facebookPixelId": "",
+    "clarityId": ""
+  }
+}

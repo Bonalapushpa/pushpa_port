@@ -1,0 +1,23 @@
+{
+  "title": "Często zadawane pytania",
+  "description": "Szczegółowe informacje o umiejętnościach technicznych, zrealizowanych projektach, wykształceniu i certyfikatach.",
+  "tagline": "FAQ",
+  "items": [
+    {
+      "q": "Jakie są Twoje główne umiejętności techniczne?",
+      "a": "Mój główny stos technologiczny to Java (Core i Advanced), JDBC, Hibernate, MySQL, HTML, CSS, JavaScript, React, Git, GitHub, Jenkins, Maven, pipeline'y CI/CD oraz eksploracja Generative AI."
+    },
+    {
+      "q": "Na czym polegał projekt Hotstar Clone CI/CD?",
+      "a": "Projekt obejmował wdrożenie zautomatyzowanego pipeline'u CI/CD przy użyciu serwera Jenkins na instancji AWS EC2, w tym automatyczne pobieranie kodu z GitHub, budowanie przez Maven, testy i deployment."
+    },
+    {
+      "q": "Co obejmowała symulacja SmartBranch 360?",
+      "a": "SmartBranch 360 była symulacją sieci i bezpieczeństwa Cisco, skupioną na konfiguracji routingu, przełączania, list kontroli dostępu oraz bezpiecznej topologii sieci oddziałowej."
+    },
+    {
+      "q": "Jakie posiadasz wykształcenie i certyfikaty?",
+      "a": "Posiadam wykształcenie B.Tech w dziedzinie Computer Science and Engineering z MITS, certyfikat AWS Certified Cloud Practitioner (wynik 798/1000) oraz certyfikaty Cisco Networking Academy."
+    }
+  ]
+}

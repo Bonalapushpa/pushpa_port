@@ -1,0 +1,32 @@
+{
+  "title": "Umiejętności techniczne i specjalizacje",
+  "description": "Kompleksowy stos technologiczny obejmujący backend Java, nowoczesny frontend, automatyzację DevOps oraz sztuczną inteligencję.",
+  "linkLabel": "Poznaj kompetencje",
+  "linkHref": "#uslugi",
+  "items": [
+    {
+      "number": "01.",
+      "icon": "code",
+      "title": "Java i Architektura Backendowa",
+      "description": "Java, Core Java, Advanced Java, JDBC, Hibernate oraz MySQL. Projektowanie bezpiecznej logiki biznesowej i trwałości danych."
+    },
+    {
+      "number": "02.",
+      "icon": "browser",
+      "title": "Frontend i Technologie Webowe",
+      "description": "React, JavaScript, HTML i CSS. Tworzenie responsywnych, przejrzystych interfejsów użytkownika opartych na komponentach."
+    },
+    {
+      "number": "03.",
+      "icon": "git-branch",
+      "title": "DevOps i Pipeline'y CI/CD",
+      "description": "Jenkins, AWS EC2, Git, GitHub, Maven oraz CI/CD. Automatyzacja integracji, budowania, testów i wdrożeń w środowiskach chmurowych."
+    },
+    {
+      "number": "04.",
+      "icon": "sparkle",
+      "title": "Generative AI i Usługi Chmurowe",
+      "description": "AWS Certified Cloud Practitioner (798/1000) i certyfikaty Cisco. Aktywna eksploracja Generative AI, modeli językowych i chmury obliczeniowej."
+    }
+  ]
+}

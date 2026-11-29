@@ -1,0 +1,20 @@
+{
+  "title": "Wybrane projekty inżynierskie",
+  "description": "Praktyczne realizacje w zakresie automatyzacji pipeline'ów CI/CD w chmurze AWS oraz symulacji bezpieczeństwa sieci korporacyjnych.",
+  "linkLabel": "Zobacz projekty",
+  "linkHref": "#realizacje",
+  "items": [
+    {
+      "category": "Chmura i CI/CD",
+      "title": "Hotstar Clone – Pipeline CI/CD przy użyciu Jenkins na AWS EC2",
+      "image": "/assets/images/t001-nova/t001-nova-project-laptop.webp",
+      "alt": "Hotstar Clone CI/CD Pipeline na AWS EC2 z Jenkinsem"
+    },
+    {
+      "category": "Sieci i Bezpieczeństwo",
+      "title": "SmartBranch 360 – Symulacja sieci i bezpieczeństwa Cisco",
+      "image": "/assets/images/t001-nova/t001-nova-project-building.webp",
+      "alt": "SmartBranch 360 symulacja sieci i bezpieczeństwa Cisco"
+    }
+  ]
+}

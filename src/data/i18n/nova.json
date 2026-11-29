@@ -1,0 +1,523 @@
+{
+  "pl": {
+    "page": {
+      "title": "Pushpa | Java Full Stack Developer i Generative AI",
+      "description": "Portfolio inżynierskie Pushpa — Java Full Stack Developer i Generative AI. Absolwentka B.Tech CSE na MITS, AWS Certified Cloud Practitioner.",
+      "heading": "Pushpa — Java Full Stack Developer i Generative AI"
+    },
+    "demoBanner": {
+      "label": "Pushpa — Java Full Stack Developer | Generative AI",
+      "downloadLabel": "GitHub",
+      "downloadHref": "https://github.com",
+      "customizeLabel": "Kontakt",
+      "customizeHref": "#kontakt"
+    },
+    "navigation": {
+      "menu": [
+        {
+          "label": "O mnie",
+          "href": "#zespol"
+        },
+        {
+          "label": "Umiejętności",
+          "href": "#uslugi"
+        },
+        {
+          "label": "Projekty",
+          "href": "#realizacje"
+        },
+        {
+          "label": "Rekomendacje",
+          "href": "#opinie"
+        }
+      ],
+      "cta": {
+        "label": "Kontakt",
+        "hoverLabel": "Napisz do mnie",
+        "href": "#contact"
+      },
+      "aria": {
+        "menuOpen": "Otwórz menu nawigacji",
+        "menuClose": "Zamknij menu",
+        "menuExpand": "Rozwiń podmenu",
+        "navMain": "Nawigacja główna",
+        "drawer": "Menu nawigacji"
+      },
+      "languageLabel": "Wybierz język"
+    },
+    "sections": {
+      "nova-hero-wireframe": {
+        "eyebrow": "JAVA FULL STACK / CLOUD & CI/CD / GENERATIVE AI",
+        "heading": "Projektowanie nowoczesnego oprogramowania i",
+        "headingAccent": "rozwiązań chmurowych",
+        "description": "Cześć, jestem Pushpa. Programistka Java Full Stack eksplorująca Generative AI, absolwentka B.Tech Computer Science and Engineering na MITS. Posiadam certyfikat AWS Cloud Practitioner oraz certyfikaty Cisco.",
+        "primaryCTA": {
+          "label": "Zobacz projekty",
+          "href": "#realizacje"
+        },
+        "secondaryCTA": {
+          "label": "O mnie",
+          "href": "#zespol"
+        },
+        "trustedBy": "Technologie",
+        "trustItems": [
+          "JAVA",
+          "REACT",
+          "JENKINS",
+          "AWS",
+          "MYSQL"
+        ],
+        "image": "/assets/images/t001-nova/t001-nova-hero.webp",
+        "imageAlt": "Pushpa — Java Full Stack Developer",
+        "stats": [
+          {
+            "value": "798",
+            "label": "Wynik certyfikacji AWS"
+          },
+          {
+            "value": "2+",
+            "label": "Główne zrealizowane projekty"
+          },
+          {
+            "value": "15+",
+            "label": "Narzędzia i technologie"
+          },
+          {
+            "value": "B.Tech",
+            "label": "Informatyka (CSE) MITS"
+          }
+        ]
+      },
+      "nova-projects": {
+        "title": "Wybrane projekty inżynierskie",
+        "description": "Praktyczne realizacje w zakresie automatyzacji pipeline'ów CI/CD w chmurze AWS oraz symulacji bezpieczeństwa sieci korporacyjnych.",
+        "linkLabel": "Zobacz projekty",
+        "linkHref": "#realizacje",
+        "items": [
+          {
+            "category": "Chmura i CI/CD",
+            "title": "Hotstar Clone – Pipeline CI/CD przy użyciu Jenkins na AWS EC2",
+            "image": "/assets/images/t001-nova/t001-nova-project-laptop.webp",
+            "alt": "Hotstar Clone CI/CD Pipeline na AWS EC2 z Jenkinsem"
+          },
+          {
+            "category": "Sieci i Bezpieczeństwo",
+            "title": "SmartBranch 360 – Symulacja sieci i bezpieczeństwa Cisco",
+            "image": "/assets/images/t001-nova/t001-nova-project-building.webp",
+            "alt": "SmartBranch 360 symulacja sieci i bezpieczeństwa Cisco"
+          }
+        ]
+      },
+      "nova-services": {
+        "title": "Umiejętności techniczne i specjalizacje",
+        "description": "Kompleksowy stos technologiczny obejmujący backend Java, nowoczesny frontend, automatyzację DevOps oraz sztuczną inteligencję.",
+        "linkLabel": "Poznaj kompetencje",
+        "linkHref": "#uslugi",
+        "items": [
+          {
+            "number": "01.",
+            "icon": "code",
+            "title": "Java i Architektura Backendowa",
+            "description": "Java, Core Java, Advanced Java, JDBC, Hibernate oraz MySQL. Projektowanie bezpiecznej logiki biznesowej i trwałości danych."
+          },
+          {
+            "number": "02.",
+            "icon": "browser",
+            "title": "Frontend i Technologie Webowe",
+            "description": "React, JavaScript, HTML i CSS. Tworzenie responsywnych, przejrzystych interfejsów użytkownika opartych na komponentach."
+          },
+          {
+            "number": "03.",
+            "icon": "git-branch",
+            "title": "DevOps i Pipeline'y CI/CD",
+            "description": "Jenkins, AWS EC2, Git, GitHub, Maven oraz CI/CD. Automatyzacja integracji, budowania, testów i wdrożeń w środowiskach chmurowych."
+          },
+          {
+            "number": "04.",
+            "icon": "sparkle",
+            "title": "Generative AI i Usługi Chmurowe",
+            "description": "AWS Certified Cloud Practitioner (798/1000) i certyfikaty Cisco. Aktywna eksploracja Generative AI, modeli językowych i chmury obliczeniowej."
+          }
+        ]
+      },
+      "nova-team": {
+        "title": "Edukacja i Certyfikaty",
+        "description": "Zmotywowana inżynier oprogramowania z solidnymi podstawami informatyki z MITS, certyfikowana w chmurze AWS oraz sieciach Cisco.",
+        "image": "/assets/images/t001-nova/t001-nova-about-team.webp",
+        "imageAlt": "Środowisko pracy programistycznej Pushpy",
+        "checks": [
+          "B.Tech w Computer Science and Engineering, MITS",
+          "AWS Certified Cloud Practitioner – 798/1000",
+          "Certyfikaty Cisco Networking Academy"
+        ],
+        "teamCount": "MITS",
+        "teamLabel": "B.Tech Computer Science & Engineering",
+        "teamAriaLabel": "Kwalifikacje inżynierskie",
+        "teamAvatars": [
+          {
+            "src": "/assets/images/t001-nova/t001-nova-avatar-01@220.webp",
+            "alt": "Programistka Java Full Stack"
+          },
+          {
+            "src": "/assets/images/t001-nova/t001-nova-avatar-02@220.webp",
+            "alt": "Inżynier DevOps i Chmury"
+          },
+          {
+            "src": "/assets/images/t001-nova/t001-nova-avatar-03@220.webp",
+            "alt": "Entuzjastka Generative AI"
+          }
+        ],
+        "buttonLabel": "Skontaktuj się",
+        "buttonHref": "#kontakt"
+      },
+      "faq3": {
+        "title": "Często zadawane pytania",
+        "description": "Szczegółowe informacje o umiejętnościach technicznych, zrealizowanych projektach, wykształceniu i certyfikatach.",
+        "tagline": "FAQ",
+        "items": [
+          {
+            "q": "Jakie są Twoje główne umiejętności techniczne?",
+            "a": "Mój główny stos technologiczny to Java (Core i Advanced), JDBC, Hibernate, MySQL, HTML, CSS, JavaScript, React, Git, GitHub, Jenkins, Maven, pipeline'y CI/CD oraz eksploracja Generative AI."
+          },
+          {
+            "q": "Na czym polegał projekt Hotstar Clone CI/CD?",
+            "a": "Projekt obejmował wdrożenie zautomatyzowanego pipeline'u CI/CD przy użyciu serwera Jenkins na instancji AWS EC2, w tym automatyczne pobieranie kodu z GitHub, budowanie przez Maven, testy i deployment."
+          },
+          {
+            "q": "Co obejmowała symulacja SmartBranch 360?",
+            "a": "SmartBranch 360 była symulacją sieci i bezpieczeństwa Cisco, skupioną na konfiguracji routingu, przełączania, list kontroli dostępu oraz bezpiecznej topologii sieci oddziałowej."
+          },
+          {
+            "q": "Jakie posiadasz wykształcenie i certyfikaty?",
+            "a": "Posiadam wykształcenie B.Tech w dziedzinie Computer Science and Engineering z MITS, certyfikat AWS Certified Cloud Practitioner (wynik 798/1000) oraz certyfikaty Cisco Networking Academy."
+          }
+        ]
+      },
+      "testimonial-v2": {
+        "title": "Rekomendacje i opinie",
+        "description": "Opinie dotyczące realizacji technicznej, pipeline'ów automatyzacji oraz współpracy inżynierskiej.",
+        "tagline": "Opinie",
+        "avatarAltPrefix": "Zdjęcie",
+        "items": [
+          {
+            "quote": "Pushpa wykazała się dużą dyscypliną inżynierską i precyzją przy wdrażaniu zautomatyzowanego pipeline'u CI/CD w Jenkinsie na AWS EC2 w projekcie Hotstar Clone.",
+            "author": "Mentor DevOps",
+            "initials": "MD",
+            "role": "Opiekun projektu Cloud & CI/CD",
+            "avatar": "https://i.pravatar.cc/150?u=mentor-devops"
+          },
+          {
+            "quote": "Świetne zrozumienie protokołów routingu i topologii bezpieczeństwa sieciowego podczas symulacji Cisco SmartBranch 360.",
+            "author": "Promotor akademicki",
+            "initials": "PA",
+            "role": "Wydział CSE, MITS",
+            "avatar": "https://i.pravatar.cc/150?u=faculty-mits"
+          },
+          {
+            "quote": "Niezawodna i skoncentrowana programistka z solidnymi podstawami w Java, relacyjnych bazach danych, React oraz nowoczesnych narzędziach AI.",
+            "author": "Współpracownik projektu",
+            "initials": "WP",
+            "role": "Full Stack Collaborator",
+            "avatar": "https://i.pravatar.cc/150?u=peer-collaborator"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "eyebrow": "POROZMAWIAJMY",
+      "heading": "Gotowy na współpracę?",
+      "description": "Szukasz zaangażowanej programistki Java Full Stack z doświadczeniem w chmurze i Generative AI? Porozmawiajmy o możliwościach współpracy.",
+      "primaryLabel": "Napisz do mnie",
+      "primaryHref": "mailto:pushpa@portfolio.dev",
+      "secondaryLabel": "Zobacz projekty",
+      "secondaryHref": "#realizacje",
+      "legalLinks": [
+        {
+          "label": "Polityka prywatności",
+          "href": "/polityka-prywatnosci/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ],
+      "footerLinks": [
+        {
+          "label": "O mnie",
+          "href": "#zespol"
+        },
+        {
+          "label": "Umiejętności",
+          "href": "#uslugi"
+        },
+        {
+          "label": "Projekty",
+          "href": "#realizacje"
+        },
+        {
+          "label": "Rekomendacje",
+          "href": "#opinie"
+        }
+      ],
+      "ariaLegal": "Dokumenty prawne",
+      "ariaNavigation": "Nawigacja stopki",
+      "copyright": "Pushpa. Wszelkie prawa zastrzeżone.",
+      "attributionPrefix": "Zbudowano na ",
+      "attributionLinkLabel": "Nova",
+      "attributionLinkHref": "https://github.com/themewagon/nova-astro"
+    }
+  },
+  "en": {
+    "page": {
+      "title": "Pushpa | Java Full Stack Developer & Generative AI",
+      "description": "Engineering portfolio of Pushpa — Java Full Stack Developer and Generative AI enthusiast. B.Tech CSE at MITS, AWS Certified Cloud Practitioner.",
+      "heading": "Pushpa — Java Full Stack Developer & Generative AI"
+    },
+    "demoBanner": {
+      "label": "Pushpa — Java Full Stack Developer | Generative AI",
+      "downloadLabel": "GitHub",
+      "downloadHref": "https://github.com",
+      "customizeLabel": "Contact",
+      "customizeHref": "#contact"
+    },
+    "navigation": {
+      "menu": [
+        {
+          "label": "About",
+          "href": "#zespol"
+        },
+        {
+          "label": "Skills",
+          "href": "#services"
+        },
+        {
+          "label": "Projects",
+          "href": "#realizacje"
+        }
+      ],
+      "cta": {
+        "label": "Contact Me",
+        "hoverLabel": "Let's Connect",
+        "href": "#contact"
+      },
+      "aria": {
+        "menuOpen": "Open navigation menu",
+        "menuClose": "Close menu",
+        "menuExpand": "Expand submenu",
+        "navMain": "Main navigation",
+        "drawer": "Navigation menu"
+      },
+      "languageLabel": "Choose language"
+    },
+    "sections": {
+      "nova-hero-wireframe": {
+        "eyebrow": "JAVA FULL STACK / CLOUD & CI/CD / GENERATIVE AI",
+        "heading": "Engineering modern software &",
+        "headingAccent": "scalable systems",
+        "description": "Hello, I'm Pushpa. A Java Full Stack Developer exploring Generative AI, with a B.Tech in Computer Science and Engineering from MITS. AWS Certified Cloud Practitioner and Cisco certified.",
+        "primaryCTA": {
+          "label": "View Projects",
+          "href": "#realizacje"
+        },
+        "secondaryCTA": {
+          "label": "About Me",
+          "href": "#zespol"
+        },
+        "socialLinks": [
+          { "label": "View LinkedIn", "href": "https://www.linkedin.com/in/bonalapushpa" },
+          { "label": "View GitHub", "href": "https://github.com/Bonalapushpa" },
+          { "label": "View Resume", "href": "/assets/uploads/pushpa-resume.pdf" }
+        ],
+        "trustedBy": "Core Stack",
+        "trustItems": [
+          "JAVA",
+          "REACT",
+          "JENKINS",
+          "AWS",
+          "MYSQL"
+        ],
+        "image": "/assets/images/t001-nova/pushpa-portrait.jpg",
+        "imageAlt": "Portrait of Pushpa, Java Full Stack Developer",
+        "stats": [
+          {
+            "value": "798",
+            "label": "AWS Cloud Practitioner Score"
+          },
+          {
+            "value": "2+",
+            "label": "Featured Major Projects"
+          },
+          {
+            "value": "8+",
+            "label": "Technical Skills & Tools"
+          },
+          {
+            "value": "B.Tech",
+            "label": "CSE Graduate, MITS"
+          }
+        ]
+      },
+      "nova-projects": {
+        "title": "Featured Engineering Projects",
+        "description": "Demonstrating practical implementations in cloud CI/CD pipeline automation and enterprise network security simulations.",
+        "linkLabel": "Explore projects",
+        "linkHref": "#realizacje",
+        "items": [
+          {
+            "category": "Cloud & CI/CD",
+            "title": "Hotstar Clone – CI/CD Pipeline using Jenkins on AWS EC2",
+            "image": "/assets/images/t001-nova/t001-nova-project-laptop.webp",
+            "alt": "Hotstar Clone CI/CD Pipeline on AWS EC2 with Jenkins"
+          },
+          {
+            "category": "Networking & Security",
+            "title": "SmartBranch 360 – Cisco Networking and Security Simulation",
+            "image": "/assets/images/t001-nova/t001-nova-project-building.webp",
+            "alt": "SmartBranch 360 Cisco Networking and Security Simulation"
+          }
+        ]
+      },
+      "nova-services": {
+        "title": "Technical Skills & Focus Areas",
+        "description": "Technologies and platforms I use to build modern applications, cloud solutions, and intelligent tools.",
+        "linkLabel": "Explore my projects",
+        "linkHref": "#services",
+        "items": [
+          { "title": "Java", "logo": "/assets/images/skills/java.svg" },
+          { "title": "Python", "logo": "/assets/images/skills/python.svg" },
+          { "title": "React.js", "logo": "/assets/images/skills/react.svg" },
+          { "title": "JavaScript", "logo": "/assets/images/skills/javascript.svg" },
+          { "title": "SQL", "logo": "/assets/images/skills/sql.svg" },
+          { "title": "AWS", "logo": "/assets/images/skills/aws.svg" },
+          { "title": "Cisco", "logo": "/assets/images/skills/cisco.svg" },
+          { "title": "Artificial Intelligence (AI)", "logo": "/assets/images/skills/artificial-intelligence.svg" }
+        ]
+      },
+      "nova-team": {
+        "title": "Education & Credentials",
+        "description": "Driven software engineer grounded in computer science fundamentals from MITS, certified in AWS cloud computing and Cisco networking principles.",
+        "image": "/assets/images/t001-nova/t001-nova-about-team.webp",
+        "imageAlt": "Pushpa development workspace and engineering focus",
+        "checks": [
+          "B.Tech in Computer Science and Engineering, MITS",
+          "AWS Certified Cloud Practitioner – 798/1000",
+          "Cisco Networking Academy Certifications"
+        ],
+        "teamCount": "MITS",
+        "teamLabel": "B.Tech Computer Science & Engineering",
+        "teamAriaLabel": "Developer Credentials",
+        "teamAvatars": [
+          {
+            "src": "/assets/images/t001-nova/t001-nova-avatar-01@220.webp",
+            "alt": "Java Full Stack Developer"
+          },
+          {
+            "src": "/assets/images/t001-nova/t001-nova-avatar-02@220.webp",
+            "alt": "DevOps & Cloud Engineer"
+          },
+          {
+            "src": "/assets/images/t001-nova/t001-nova-avatar-03@220.webp",
+            "alt": "Generative AI Explorer"
+          }
+        ],
+        "buttonLabel": "Get in touch",
+        "buttonHref": "#contact"
+      },
+      "faq3": {
+        "title": "Frequently Asked Questions",
+        "description": "Detailed background on technical skills, project implementations, academic foundations, and cloud credentials.",
+        "tagline": "FAQ",
+        "items": [
+          {
+            "q": "What are your primary technical skills and technologies?",
+            "a": "My primary skills span Java (Core & Advanced), JDBC, Hibernate, MySQL, HTML, CSS, JavaScript, React, Git, GitHub, Jenkins, Maven, CI/CD pipelines, and ongoing exploration of Generative AI."
+          },
+          {
+            "q": "What was implemented in the Hotstar Clone CI/CD project?",
+            "a": "The project established an automated CI/CD pipeline using Jenkins hosted on an AWS EC2 instance. It handled automated code pull from GitHub, Maven compilation and testing, and cloud deployment."
+          },
+          {
+            "q": "What did the SmartBranch 360 simulation cover?",
+            "a": "SmartBranch 360 was a comprehensive Cisco networking and security simulation focusing on enterprise router and switch configurations, secure access controls, and network resilience."
+          },
+          {
+            "q": "What education and certifications do you hold?",
+            "a": "I hold a B.Tech in Computer Science and Engineering from MITS, the AWS Certified Cloud Practitioner certification (score: 798/1000), and Cisco Networking Academy certifications."
+          }
+        ]
+      },
+      "testimonial-v2": {
+        "title": "Endorsements & Recommendations",
+        "description": "Feedback on technical execution, automated pipeline design, and collaborative development.",
+        "tagline": "Endorsements",
+        "avatarAltPrefix": "Photo of",
+        "items": [
+          {
+            "quote": "Pushpa demonstrated strong engineering discipline and precision in setting up the automated Jenkins CI/CD pipeline on AWS EC2 for the Hotstar Clone project.",
+            "author": "DevOps Mentor",
+            "initials": "DM",
+            "role": "Cloud & CI/CD Project Guide",
+            "avatar": "https://i.pravatar.cc/150?u=mentor-devops"
+          },
+          {
+            "quote": "Exhibited an in-depth grasp of routing protocols and network security topologies during the SmartBranch 360 Cisco simulation.",
+            "author": "Academic Guide",
+            "initials": "AG",
+            "role": "Faculty of CSE, MITS",
+            "avatar": "https://i.pravatar.cc/150?u=faculty-mits"
+          },
+          {
+            "quote": "A reliable and focused full-stack developer with sound fundamentals in Core Java, relational databases, React, and emerging AI tools.",
+            "author": "Peer Collaborator",
+            "initials": "PC",
+            "role": "Full Stack Teammate",
+            "avatar": "https://i.pravatar.cc/150?u=peer-collaborator"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "eyebrow": "LET'S CONNECT",
+      "heading": "Ready to collaborate?",
+      "description": "Looking for a dedicated Java Full Stack Developer with cloud and generative AI expertise? Let's discuss upcoming opportunities.",
+      "primaryLabel": "Get in touch",
+      "primaryHref": "mailto:pushpa@portfolio.dev",
+      "secondaryLabel": "View Projects",
+      "secondaryHref": "#realizacje",
+      "legalLinks": [
+        {
+          "label": "Privacy policy",
+          "href": "/polityka-prywatnosci/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ],
+      "footerLinks": [
+        {
+          "label": "About",
+          "href": "#zespol"
+        },
+        {
+          "label": "Skills",
+          "href": "#services"
+        },
+        {
+          "label": "Projects",
+          "href": "#realizacje"
+        },
+        {
+          "label": "Reviews",
+          "href": "#opinie"
+        }
+      ],
+      "ariaLegal": "Legal documents",
+      "ariaNavigation": "Footer navigation",
+      "copyright": "Pushpa. All rights reserved.",
+      "attributionPrefix": "Built with ",
+      "attributionLinkLabel": "Nova",
+      "attributionLinkHref": "https://github.com/themewagon/nova-astro"
+    }
+  }
+}

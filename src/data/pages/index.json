@@ -1,0 +1,15 @@
+{
+  "seo": {
+    "title": "Pushpa | Java Full Stack Developer & Generative AI",
+    "description": "Engineering portfolio of Pushpa — Java Full Stack Developer and Generative AI enthusiast. B.Tech CSE at MITS, AWS Certified Cloud Practitioner."
+  },
+  "heading": "Pushpa — Java Full Stack Developer & Generative AI",
+  "sections": [
+    { "id": "navbar", "variant": "floating" },
+    { "id": "hero", "variant": "nova" },
+    { "id": "portfolio", "variant": "nova" },
+    { "id": "novaServices", "variant": "default" },
+    { "id": "novaTeam", "variant": "default" },
+    { "id": "footer", "variant": "nova" }
+  ]
+}
