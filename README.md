@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Nova - Free Tailwind CSS & Astro Portfolio Website Template
 
 #### Preview
@@ -39,3 +40,6 @@ Design and code is completely written by WebScale and development team.
  - Design and Code is Copyright &copy; <a href="https://webscale.pl/" target="_blank">WebScale</a>
  - Licensed cover under [MIT]
  - Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+=======
+# pushpa_port
+>>>>>>> 3cc7181aaa7cf7ddf7c3631de7ef3cc3b53adf5f
